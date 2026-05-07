@@ -1,1 +1,2 @@
-EU SOU LINDO
+EU SOU LIND
+vai corinthians
